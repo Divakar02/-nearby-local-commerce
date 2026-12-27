@@ -1,340 +1,313 @@
-::: {align="center"}
+ <div align="center">
+
 # NEARBY
 
 ### Your Neighbourhood. Digitally Connected.
 
-**A local-commerce discovery platform built to help neighbourhood
-retailers get discovered --- and help customers find what they need
-nearby.**
+**Discover Local. Support Local.**
 
-`<br/>`{=html}
+A smarter way to discover products, compare prices, and connect with businesses around you.
 
 [![React](https://img.shields.io/badge/React-19-149ECA?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-7-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-8-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vite.dev/)
-[![Tailwind
-CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 
-`<br/>`{=html}
+<br/>
 
-[Explore the
-Repository](https://github.com/Divakar02/-nearby-local-commerce) ·
-[Report an
-Issue](https://github.com/Divakar02/-nearby-local-commerce/issues)
-:::
+**A local commerce discovery platform built to bring neighbourhood businesses into the digital world.**
 
-------------------------------------------------------------------------
+</div>
 
-## The idea
+---
 
-Local stores have products, inventory and customers --- but often lack
-the digital visibility that large commerce platforms enjoy.
+## ✦ Overview
 
-**Nearby is designed to bridge that gap.**
+**Nearby** is a local commerce discovery platform designed to bridge the gap between customers and existing neighbourhood businesses.
 
-Instead of building dark stores or replacing neighbourhood retailers,
-Nearby gives existing businesses a digital storefront where customers
-can discover nearby shops, explore products, compare listed prices,
-check stock updates and reserve items for in-store pickup.
+Finding a product shouldn't mean visiting multiple shops, making endless phone calls, or relying on guesswork about availability and pricing.
 
-The principle is simple:
+Nearby aims to make local shopping more discoverable, transparent, and convenient by connecting customers with nearby retailers through a unified digital experience.
 
-> **Bring customers to local businesses. Don't replace the businesses
-> that already serve them.**
+Customers can discover products, explore local stores, compare prices, check availability, and connect directly with vendors.
 
-Nearby is being developed as a local-commerce discovery and engagement
-platform, with a focus on independent retailers and neighbourhood-level
-shopping.
+At the same time, independent businesses gain an opportunity to establish their digital presence, showcase their products, attract new customers, and grow beyond their traditional geographical reach.
 
-## Why Nearby?
+> We don't replace local businesses. We empower them to grow.
 
-  -----------------------------------------------------------------------
-  Traditional local shopping          The Nearby approach
-  ----------------------------------- -----------------------------------
-  Customers visit multiple shops to   Discover products and stores from
-  find an item.                       one interface.
+## ✦ The Vision
 
-  Product and price information is    Compare available local listings
-  difficult to compare.               and prices.
+Traditional local businesses often have excellent products and competitive prices, but limited digital visibility.
 
-  Small retailers have limited online Give local vendors a digital
-  visibility.                         storefront.
+Customers, meanwhile, may not know which nearby stores stock the products they need.
 
-  Customers may travel without        Show stock information and its
-  knowing availability.               last-updated status.
+Nearby aims to solve both sides of this problem.
 
-  Customer enquiries happen shop by   Let customers send product requests
-  shop.                               to participating vendors.
-  -----------------------------------------------------------------------
+| For Customers | For Local Businesses |
+|---|---|
+| Discover products nearby | Establish a digital storefront |
+| Compare prices across shops | Reach more potential customers |
+| Explore multiple categories | Showcase products and offers |
+| Check stock availability | Receive customer enquiries |
+| Connect directly with vendors | Improve digital visibility |
+| Discover better local options | Grow beyond walk-in traffic |
 
-## What the prototype includes
+## ✦ Core Features
 
-### Customer experience
+### 🔎 Smart Product Discovery
+Discover products across multiple categories using a unified search experience.
 
--   **Neighbourhood discovery** --- browse stores associated with a
-    selected neighbourhood.
--   **Product search** --- search across product names, brands,
-    categories, tags and shop information.
--   **Category browsing** --- explore categories such as Electronics,
-    Stationery, Home & Kitchen, Clothing, Groceries, Furniture,
-    Hardware, Beauty and Sports.
--   **Map view** --- access a map-oriented store discovery screen.
--   **Product comparison** --- compare local product listings and
-    prices.
--   **Stock freshness indicators** --- view stock verification and
-    update information where provided.
--   **Reserve for pickup** --- create a reservation and choose a pickup
-    window.
--   **Pay at the counter** --- the intended flow keeps payment at the
-    physical store rather than introducing a central checkout.
--   **Product requests** --- ask participating vendors for an item that
-    is not currently listed.
--   **Saved items and stores** --- keep track of favourites.
--   **Customer profile and storefront views** --- navigate
-    customer-facing account and shop pages.
+### 📍 Location-Based Discovery
+Explore products and businesses based on geographical proximity and neighbourhood availability.
 
-### Vendor experience
+### ⚖️ Local Price Comparison
+Compare the prices of the same product across multiple nearby retailers.
 
--   **Vendor dashboard** --- view store-level operational information
-    and activity indicators.
--   **Catalogue management** --- add and manage product listings.
--   **Inventory updates** --- update prices, stock quantities and
-    verification status.
--   **Reservation handling** --- review reservations and update pickup
-    status.
--   **Customer requests** --- respond to product availability enquiries.
--   **Vendor onboarding** --- access a dedicated onboarding flow.
--   **Growth tools** --- manage promotional or sponsored offer entries.
+### 📦 Stock Availability
+View product availability indicators and inventory update timestamps to make more informed shopping decisions.
 
-### Experience and interface
+### 🏪 Digital Storefronts
+Give local businesses an online identity with business information, product catalogues, offers, and customer-facing profiles.
 
--   Responsive customer and vendor interfaces.
--   Light and dark themes.
--   Neighbourhood-aware browsing.
--   Persistent prototype state using browser local storage.
--   Toast feedback for key interactions.
+### 🤝 Direct Vendor Connections
+Connect customers directly with local retailers through enquiries, contact options, WhatsApp, and reservation workflows.
 
-> **Prototype note:** This repository currently represents a product
-> prototype. It uses seeded sample stores and product data, with
-> browser-local persistence for interactive flows. Stock timestamps,
-> store counts, dashboard figures and other sample values should not be
-> interpreted as verified live business data. Production integrations,
-> live inventory synchronisation, authentication, payments and delivery
-> operations require separate implementation.
+### 🔔 Nearby Request
+Request products that are not currently discoverable on the platform.
 
-## Product philosophy
+### ❤️ Favourites and Price Watch
+Save products and stores and explore future price-tracking and restock notification capabilities.
 
-Nearby is **not another quick-commerce dark-store model**.
+### 📊 Vendor Insights
+Provide businesses with visibility into product engagement, customer enquiries, and storefront performance.
 
--   No company-owned dark stores are required by the concept.
--   Existing local retailers remain the sellers.
--   Vendors retain their physical storefronts and fulfilment operations.
--   Customers discover and reserve; participating stores prepare orders
-    for pickup.
--   The platform aims to increase the discoverability and customer reach
-    of neighbourhood businesses.
+## ✦ Explore the Platform
 
-The longer-term opportunity is to build a digital layer for local
-commerce --- connecting nearby demand with existing local supply.
+Nearby is designed around three connected experiences.
 
-## Application structure
+| Experience | Purpose |
+|---|---|
+| **Customer** | Discover products, compare prices, explore shops, and connect with vendors. |
+| **Vendor** | Manage a digital storefront, showcase products, and receive enquiries. |
+| **Administrator** | Manage businesses, listings, categories, verification, and platform activity. |
 
-The app is organised around two experiences: customer-facing discovery
-and vendor-facing store operations.
+## ✦ Supported Categories
 
-``` text
-src/
-├── components/       # Shared UI components and shells
-├── context/          # Nearby application state and actions
-├── data/             # Seed data, categories and formatting helpers
-├── pages/            # Customer and vendor pages
-├── types/            # Shared TypeScript models
-├── App.tsx           # Application routing and mode selection
-└── main.tsx          # React application entry point
+Nearby is envisioned as a multi-category discovery platform rather than a grocery-only application.
+
+- Electronics and Accessories
+- Mobile Phones and Accessories
+- Fashion and Clothing
+- Footwear
+- Groceries and Daily Essentials
+- Home and Kitchen
+- Furniture and Appliances
+- Beauty and Personal Care
+- Stationery and Books
+- Sports and Fitness
+- Hardware and Electrical Supplies
+- Automobile Accessories
+- Gifts and Lifestyle
+- Other Local Businesses
+
+## ✦ How Nearby Works
+
+```mermaid
+flowchart TD
+    A["Customer opens Nearby"] --> B["Searches for a product"]
+    B --> C["Nearby discovers matching local listings"]
+    C --> D["Compare price, distance and availability"]
+    D --> E["Explore the selected store"]
+    E --> F["Contact / Enquire / Reserve"]
+    F --> G["Customer connects with the vendor"]
+    G --> H["Vendor fulfils the request"]
 ```
 
-### Main customer pages
+**The principle is simple:** Customers discover. Vendors connect. Local businesses grow.
 
-`HomePage` · `OnboardingPage` · `CategoriesPage` · `MapPage` ·
-`ProductDetailsPage` · `ComparisonPage` · `ReservePage` · `RequestPage`
-· `StorefrontPage` · `ProfilePage`
+## ✦ Business Philosophy
 
-### Main vendor pages
+Nearby follows a vendor-first approach.
 
-`VendorDashboardPage` · `VendorCataloguePage` · `VendorInventoryPage` ·
-`VendorGrowthPage` · `VendorOnboardingPage`
+It is designed as a discovery and customer-acquisition platform, not a conventional inventory-owning e-commerce retailer.
 
-## Technology stack
+- Existing businesses retain ownership of their inventory.
+- Vendors control their own prices and product availability.
+- Vendors remain responsible for accepting and fulfilling customer requests.
+- Customers can connect directly with businesses.
+- Reserve-and-collect workflows can simplify local shopping.
+- Optional shop-managed or partner delivery can be explored as the platform evolves.
 
-  Layer                             Technologies
-  --------------------------------- ------------------------------------
-  UI library                        React 19
-  Language                          TypeScript
-  Build tooling                     Vite
-  Styling                           Tailwind CSS 4
-  Icons                             Lucide React
-  Client-side state                 React Context and Hooks
-  Prototype persistence             Browser `localStorage`
-  AI SDK dependency                 Google GenAI SDK (`@google/genai`)
-  Supporting runtime dependencies   Express, dotenv
+Nearby's purpose is to strengthen the existing local retail ecosystem through technology.
 
-The repository includes a Gemini API key example in `.env.example`.
-AI-backed functionality should only be considered active where it is
-explicitly wired into the application. Never expose a private API key in
-client-side code or commit real credentials.
+## ✦ Technology Stack
 
-## Getting started
+The current project is built using a modern frontend development stack.
+
+| Technology | Purpose |
+|---|---|
+| React 19 | Component-based user interface |
+| TypeScript | Type-safe development |
+| Vite | Development server and build tooling |
+| Tailwind CSS 4 | Styling and responsive layouts |
+| Lucide React | Interface icons |
+| Google GenAI SDK | AI integration dependency |
+
+## ✦ Getting Started
+
+Follow these instructions to run the project locally.
 
 ### Prerequisites
 
--   Node.js (a current LTS release is recommended)
--   npm
--   Git
+Make sure you have installed:
 
-### 1. Clone the repository
+- [Node.js](https://nodejs.org/)
+- npm
+- Git
 
-``` bash
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/Divakar02/-nearby-local-commerce.git
+```
+
+### 2. Navigate to the Project
+
+```bash
 cd -nearby-local-commerce
 ```
 
-### 2. Install dependencies
+### 3. Install Dependencies
 
-``` bash
+```bash
 npm install
 ```
 
-### 3. Configure environment variables
+### 4. Configure Environment Variables
 
-Copy the example file:
+If your local setup requires environment variables, use the example file as a reference.
 
-``` bash
+```bash
 cp .env.example .env
 ```
 
-Add valid values only if the relevant integration is being used:
+Add the required values to your local `.env` file. Never commit private API keys or credentials.
 
-``` env
-GEMINI_API_KEY=your_gemini_api_key
-APP_URL=http://localhost:3000
-```
+### 5. Start the Development Server
 
-Do not commit `.env` or share private credentials.
-
-### 4. Start the development server
-
-``` bash
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite. The configured development port is
-`3000`.
+Open the local URL displayed in your terminal to explore the application.
 
-### 5. Create a production build
+### 6. Build for Production
 
-``` bash
+```bash
 npm run build
 ```
 
-### 6. Preview the production build
+To preview the production build:
 
-``` bash
+```bash
 npm run preview
 ```
 
-### Available scripts
+## ✦ Project Structure
 
-  Command             Description
-  ------------------- ------------------------------------------------
-  `npm run dev`       Start the Vite development server on port 3000
-  `npm run build`     Build the application for production
-  `npm run preview`   Preview the production build
-  `npm run lint`      Run TypeScript checks (`tsc --noEmit`)
-  `npm run clean`     Remove generated `dist` and `server.js` files
+```text
+-nearby-local-commerce/
+│
+├── design/              # Design assets and references
+├── src/                 # Application source code
+├── .env.example         # Example environment configuration
+├── .gitignore
+├── index.html
+├── metadata.json
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
+```
 
-## Current scope and roadmap
+## ✦ Development Roadmap
 
-Nearby is being shaped as a practical platform for local discovery and
-vendor enablement. The following are potential production milestones,
-not claims that these capabilities are already deployed.
+Nearby is envisioned as an evolving platform.
 
--   [ ] Vendor identity verification and secure authentication
--   [ ] Production database and hosted API
--   [ ] Live inventory updates from participating stores
--   [ ] Reliable geolocation and distance-based store discovery
--   [ ] Vendor onboarding and store approval workflow
--   [ ] Customer notifications for reservation and availability updates
--   [ ] Analytics based on real store and customer activity
--   [ ] Secure production deployment and monitoring
--   [ ] Optional delivery partnerships without operating dark stores
+- [x] Initial product concept and vision
+- [x] Repository and development environment
+- [ ] Customer discovery experience
+- [ ] Location-based product discovery
+- [ ] Product comparison interface
+- [ ] Digital vendor storefronts
+- [ ] Vendor management dashboard
+- [ ] Administrative dashboard
+- [ ] Nearby Request
+- [ ] Price Watch and Restock Alerts
+- [ ] Real-time inventory integrations
+- [ ] Business analytics
+- [ ] Backend and database integration
+- [ ] Production deployment and scalability
 
-## Contributing
+*Roadmap items represent planned development milestones and should not be interpreted as completed functionality.*
 
-Contributions, feedback and ideas are welcome.
+## ✦ Project Status
 
-1.  Fork the repository.
-2.  Create a feature branch: `git checkout -b feature/your-feature`.
-3.  Make your changes and run the available checks.
-4.  Commit your work: `git commit -m "Add: your feature"`.
-5.  Push your branch and open a Pull Request.
+**Development Stage:** Prototype / Active Development
 
-For major changes, open an issue first to discuss the proposed
-direction.
+Nearby is currently being developed as a product prototype to demonstrate the platform's concept, user experience, and core workflows.
 
-## Project contributors
+Sample listings and inventory information used in the prototype are demonstration data. Live inventory verification, persistent accounts, transactions, and other production capabilities will require further implementation.
 
-::: {align="center"}
-### Built with a shared vision for local commerce.
+## ✦ Contributors
 
-```{=html}
+Built with curiosity, collaboration, and a shared vision for empowering local businesses.
+
 <table>
-```
-```{=html}
-<tr>
-```
-```{=html}
-<td align="center" width="50%">
-```
-`<a href="https://www.linkedin.com/in/divakar-ejilan/">`{=html}
-`<strong>`{=html}Divakar Ejilan`</strong>`{=html} `</a>`{=html}
-`<br/>`{=html} Project Contributor `<br/>`{=html}
-`<a href="https://www.linkedin.com/in/divakar-ejilan/">`{=html}LinkedIn
-↗`</a>`{=html}
-```{=html}
-</td>
-```
-```{=html}
-<td align="center" width="50%">
-```
-`<a href="https://www.linkedin.com/in/sachinuxops/">`{=html}
-`<strong>`{=html}Sachin Prabakaran`</strong>`{=html} `</a>`{=html}
-`<br/>`{=html} Project Contributor `<br/>`{=html}
-`<a href="https://www.linkedin.com/in/sachinuxops/">`{=html}LinkedIn
-↗`</a>`{=html}
-```{=html}
-</td>
-```
-```{=html}
-</tr>
-```
-```{=html}
+  <tr>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/divakar-ejilan/">
+        <strong>Divakar Ejilan</strong>
+      </a>
+      <br/>
+      Product Concept · Development
+      <br/>
+      <a href="https://www.linkedin.com/in/divakar-ejilan/">LinkedIn ↗</a>
+    </td>
+    <td align="center">
+      <a href="https://www.linkedin.com/in/sachinuxops/">
+        <strong>Sachin Prabakaran</strong>
+      </a>
+      <br/>
+      Collaboration · Development
+      <br/>
+      <a href="https://www.linkedin.com/in/sachinuxops/">LinkedIn ↗</a>
+    </td>
+  </tr>
 </table>
-```
-:::
 
-## License
+## ✦ Our Mission
 
-No license has currently been specified for this repository. Unless a
-license is added, standard copyright restrictions apply and reuse or
-redistribution is not automatically permitted.
+We believe every neighbourhood business deserves a place in the digital economy.
 
-------------------------------------------------------------------------
+Technology should not only make shopping easier; it should also create opportunities for the businesses that make our neighbourhoods thrive.
 
-::: {align="center"}
-**NEARBY**
+**Nearby is more than finding what's around you. It's about bringing your neighbourhood closer.**
 
-*Discover local. Support local. Grow together.*
+<div align="center">
 
-[Back to
-repository](https://github.com/Divakar02/-nearby-local-commerce)
-:::
+### NEARBY
+
+**Your Neighbourhood. Digitally Connected.**
+
+*Discover Local. Support Local.*
+
+</div>
+
+---
+
+<div align="center">
+
+If you believe in empowering local businesses through technology, consider giving this project a ⭐.
+
+</div>

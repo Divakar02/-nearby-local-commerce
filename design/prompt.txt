@@ -1,0 +1,34 @@
+Convert the existing Nearby UI designs into a complete, navigable static website prototype.
+Requirements:
+
+
+Connect all existing customer screens through functional navigation.
+
+Connect vendor dashboard screens.
+
+Add a navigation system to switch between Customer and Vendor experiences.
+
+Implement functional light/dark theme switching.
+
+Use realistic sample Indian shops and products.
+
+Make search functional using local demo data.
+
+Make category filters functional.
+
+Make product comparison interactive.
+
+Make shop profiles accessible from search results.
+
+Add working enquiry and reservation demonstration flows.
+
+Make the website fully responsive for mobile, tablet and desktop.
+
+Use local demo data. No backend or authentication service is required.
+
+Preserve the existing Nearby premium visual identity.
+
+Ensure every navigation link and button has a meaningful action.
+Create a complete website with a working homepage at /, not a collection of disconnected screenshots.
+Prepare all files and assets for static website deployment.
+Do not introduce paid dependencies or external API requirements. You can hotlink images from the html

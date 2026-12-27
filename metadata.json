@@ -1,0 +1,6 @@
+{
+  "name": "NEARBY",
+  "description": "Your Neighbourhood. Digitally Connected. Discover real-time stock, compare local INR prices, and reserve directly at verified Chennai stores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

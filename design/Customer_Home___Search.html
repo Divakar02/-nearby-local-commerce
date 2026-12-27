@@ -1,0 +1,483 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NEARBY — Your Neighbourhood. Digitally Connected.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="082606e19e29c671===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#B99A68',
+        'success': '#183C35',
+        'on-success': '#FFFFFF',
+        'success-container': '#E4ECE9',
+        'on-success-container': '#183C35',
+        'warning': '#9A6B2F',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#F6EFE2',
+        'on-warning-container': '#6B471A',
+        'sponsored': '#6B5635',
+        'sponsored-container': '#F3EDE2',
+        'on-sponsored-container': '#5C4724',
+        'light-primary': '#183C35',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E4ECE9',
+        'light-on-primary-container': '#183C35',
+        'light-secondary': '#244D44',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E8F0EC',
+        'light-on-secondary-container': '#183C35',
+        'light-tertiary': '#B99A68',
+        'light-on-tertiary': '#171A1C',
+        'light-tertiary-container': '#F5EFE4',
+        'light-on-tertiary-container': '#5C4724',
+        'light-error': '#B42318',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE4E2',
+        'light-on-error-container': '#7A271A',
+        'light-background': '#F7F7F5',
+        'light-on-background': '#171A1C',
+        'light-surface': '#F7F7F5',
+        'light-surface-dim': '#EBECE8',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F1F2EE',
+        'light-surface-container': '#EAECE7',
+        'light-surface-container-high': '#E2E5DF',
+        'light-surface-container-highest': '#D9DDD6',
+        'light-on-surface': '#171A1C',
+        'light-surface-variant': '#E5E8E4',
+        'light-on-surface-variant': '#5D6460',
+        'light-outline': '#747B77',
+        'light-outline-variant': '#E5E8E4',
+        'light-inverse-surface': '#1A211E',
+        'light-inverse-on-surface': '#F4F1E9',
+        'light-inverse-primary': '#A6C5B3',
+        'dark-primary': '#A6C5B3',
+        'dark-on-primary': '#101614',
+        'dark-primary-container': '#22322B',
+        'dark-on-primary-container': '#D8EAE0',
+        'dark-secondary': '#8EB29D',
+        'dark-on-secondary': '#101614',
+        'dark-secondary-container': '#1F2E27',
+        'dark-on-secondary-container': '#CBE0D3',
+        'dark-tertiary': '#C5A879',
+        'dark-on-tertiary': '#101614',
+        'dark-tertiary-container': '#332B1D',
+        'dark-on-tertiary-container': '#EAD9BC',
+        'dark-error': '#F2B8B5',
+        'dark-on-error': '#601410',
+        'dark-error-container': '#4A1815',
+        'dark-on-error-container': '#F9DEDC',
+        'dark-background': '#101614',
+        'dark-on-background': '#F4F1E9',
+        'dark-surface': '#101614',
+        'dark-surface-dim': '#0D1210',
+        'dark-surface-bright': '#252E2A',
+        'dark-surface-container-lowest': '#1A211E',
+        'dark-surface-container-low': '#151C19',
+        'dark-surface-container': '#1E2622',
+        'dark-surface-container-high': '#26302B',
+        'dark-surface-container-highest': '#2F3B35',
+        'dark-on-surface': '#F4F1E9',
+        'dark-surface-variant': '#26302B',
+        'dark-on-surface-variant': '#9AA69F',
+        'dark-outline': '#6E7A73',
+        'dark-outline-variant': '#303A34',
+        'dark-inverse-surface': '#F4F1E9',
+        'dark-inverse-on-surface': '#171A1C',
+        'dark-inverse-primary': '#183C35',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.3px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '17px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '15px', letterSpacing: '0.1px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <script>
+    (function(){
+      try {
+        if (localStorage.getItem('nearby-theme') === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased transition-colors duration-200">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-background dark:bg-dark-background flex flex-col pb-24">
+
+    <!-- Top Header & Location Bar -->
+    <header class="sticky top-0 z-30 bg-light-background/95 dark:bg-dark-background/95 backdrop-blur-md border-b border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <button type="button" onclick="toggleLocationModal()" class="flex items-center gap-gutter-sm text-left group min-w-0">
+          <span class="w-9 h-9 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+            <span class="material-symbols-outlined text-[20px]" style="font-variation-settings: &#39;FILL&#39; 1;">location_on</span>
+          </span>
+          <div class="min-w-0">
+            <div class="flex items-center gap-1">
+              <span class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface truncate" data-design-text-token="title-md" id="active-location">T. Nagar, Chennai</span>
+              <span class="material-symbols-outlined text-[18px] text-light-on-surface-variant dark:text-dark-on-surface-variant shrink-0">expand_more</span>
+            </div>
+            <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">48 verified stores • 3 km</p>
+          </div>
+        </button>
+
+        <div class="flex items-center gap-1.5 shrink-0">
+          <button type="button" id="theme-toggle" onclick="toggleNearbyTheme()" aria-label="Toggle colour theme" class="w-8 h-8 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant text-light-tertiary dark:text-dark-tertiary flex items-center justify-center shadow-sm hover:border-light-tertiary dark:hover:border-dark-tertiary transition duration-state-change">
+            <span class="material-symbols-outlined text-[17px]" id="theme-icon">dark_mode</span>
+          </button>
+          <a href="../vendor-dashboard/VendorDashboard.html" class="px-2.5 py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container transition duration-state-change">
+            <span data-design-text-token="label-sm">Vendor</span>
+          </a>
+          <a href="../admin-overview/AdminOverview.html" class="px-2.5 py-1 rounded-full bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container transition duration-state-change">
+            <span data-design-text-token="label-sm">Admin</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Universal Search Bar -->
+      <!-- COMPONENT: input-field-icon -->
+      <div data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center">
+        <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant dark:text-dark-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+        <input id="universal-search" type="search" placeholder="Search products, brands or Chennai shops..." oninput="filterProducts(this.value)" class="w-full rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest pl-10 pr-12 py-2.5 text-body-md text-light-on-surface dark:text-dark-on-surface placeholder:text-light-on-surface-variant dark:placeholder:text-dark-on-surface-variant shadow-[0_2px_10px_rgba(23,26,28,0.04)] dark:shadow-none focus:border-light-primary dark:focus:border-dark-primary focus:ring-1 focus:ring-light-primary dark:focus:ring-dark-primary">
+        <a href="../nearby-map/NearbyMap.html" aria-label="Open map view" class="absolute right-2 w-8 h-8 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container flex items-center justify-center text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition duration-state-change">
+          <span class="material-symbols-outlined text-[18px]">map</span>
+        </a>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg pt-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Brand Promise Banner -->
+      <section class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg shadow-[0_2px_10px_rgba(23,26,28,0.04)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.28)] flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-1">
+          <div class="flex items-center gap-2">
+            <span class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface tracking-tight" data-design-text-token="headline-sm">NEARBY</span>
+            <span class="w-1.5 h-1.5 rounded-full bg-light-tertiary dark:bg-dark-tertiary"></span>
+            <span class="font-label text-label-sm text-light-on-tertiary-container dark:text-dark-tertiary">Chennai</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">Your Neighbourhood. Digitally Connected. Compare real-time stock across independent local stores.</p>
+        </div>
+        <span class="w-11 h-11 rounded-md bg-light-primary-container dark:bg-dark-primary-container text-light-primary dark:text-dark-primary flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[24px]">storefront</span>
+        </span>
+      </section>
+
+      <!-- Category Discovery -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Browse categories</h2>
+          <a href="../product-category-search/ProductCategorySearch.html" class="font-label text-label-sm text-light-primary dark:text-dark-primary" data-design-text-token="label-sm">All 9 categories →</a>
+        </div>
+        <div class="grid grid-cols-4 gap-gutter-sm">
+          <button type="button" onclick="selectCategory(&#39;Electronics&#39;)" class="cat-btn flex flex-col items-center gap-1.5 p-gutter-sm rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary">headphones</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Electronics</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;Stationery&#39;)" class="cat-btn flex flex-col items-center gap-1.5 p-gutter-sm rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary">edit_note</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Stationery</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;Groceries&#39;)" class="cat-btn flex flex-col items-center gap-1.5 p-gutter-sm rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary">shopping_basket</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Groceries</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;Clothing&#39;)" class="cat-btn flex flex-col items-center gap-1.5 p-gutter-sm rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary">checkroom</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Clothing</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;Furniture&#39;)" class="cat-btn flex flex-col items-center gap-1.5 p-gutter-sm rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary">chair</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Furniture</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;Hardware&#39;)" class="cat-btn flex flex-col items-center gap-1.5 p-gutter-sm rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary">handyman</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Hardware</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;Beauty&#39;)" class="cat-btn flex flex-col items-center gap-1.5 p-gutter-sm rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary">spa</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Beauty</span>
+          </button>
+          <button type="button" onclick="selectCategory(&#39;Sports&#39;)" class="cat-btn flex flex-col items-center gap-1.5 p-gutter-sm rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change">
+            <span class="material-symbols-outlined text-[22px] text-light-primary dark:text-dark-primary">sports_cricket</span>
+            <span class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-sm">Sports</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Sponsored Local Highlight -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Featured local store</h2>
+          <!-- COMPONENT: badge-sponsored -->
+          <span data-component-id="badge-sponsored" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-sponsored-container dark:bg-dark-tertiary-container text-on-sponsored-container dark:text-dark-on-tertiary-container">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Sponsored</span>
+          </span>
+        </div>
+        <a href="../vendor-storefront/VendorStorefrontCatalogue.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant overflow-hidden shadow-[0_2px_10px_rgba(23,26,28,0.04)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.28)] hover:border-light-tertiary dark:hover:border-dark-tertiary transition duration-state-change block">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBvckth2AEIVffgyd_5MC6gSJmz8Asn5cGcBfLyClayvL8BtJeOUWTSHof2_Z2uGZ8QsmhvTfYEXZYrJ26AEZUmJTzojqST-94DfQjrV3E7doYOXXBD5LgJrXpZd1yfmyjbY0WBTSZNdY-2PZ0_p_nkac6oLwI16YalA7Fd4eR7PNqx62ZwlfJ0LHJGEHMVAaE-BiX3YGoRciioCqGRA1REA_GOe2RQDJFqniQE3405q-OmoFiHqpX5azzi" alt="Adyar Audio &amp; Tech storefront in Chennai" class="w-full h-40 object-cover" data-stitch-original-src="0e11433b0753b25b===../../images/store_electronics.jpg">
+          <div class="p-gutter-lg flex items-center justify-between gap-gutter-md">
+            <div>
+              <h3 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Adyar Audio &amp; Tech</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">LB Road, Adyar • 1.8 km • Open till 9:30 PM</p>
+            </div>
+            <span class="material-symbols-outlined text-light-primary dark:text-dark-primary">arrow_forward</span>
+          </div>
+        </a>
+      </section>
+
+      <!-- Verified Nearby Products -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">Compare nearby stock</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="mono-sm" id="result-count">4 items</span>
+        </div>
+
+        <div id="product-list" class="grid grid-cols-1 gap-gutter-md">
+
+          <!-- Product 1 -->
+          <a href="../product-comparison/ProductComparison.html" data-title="sony wh-1000xm5 headphones electronics" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-md shadow-[0_2px_10px_rgba(23,26,28,0.04)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.28)] hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change flex gap-gutter-md items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCY9iuzR2-2AUYCHKcRvG2BLnq7WlUQlNqig_zslLnrdVcOyYHJqsugNdnPRjZs-Yjd_ZWVIEG5s4bnQGx4j5CIYdS6lwCUeXnJuMr0xp2E7ybCcBChTxvOheudnwfybg8SwdWZrEY_APteZZRvjoaoOhrhmhpkryhO0UTNrkjNhwzFDgqoXkAtOYOzo5js2Ri8_P1eSxNcUYV7OaTH77LqebznDbDkfVVelPhO4VcC6u-BAwjq6FEt1rQK" alt="Sony WH-1000XM5 Wireless Headphones" class="w-24 h-24 rounded-md object-cover bg-light-surface-container-low dark:bg-dark-surface-container shrink-0" data-stitch-original-src="50e2b295524681a3===../../images/product_headphones.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Electronics</span>
+                <span data-component-id="badge-verified" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                  <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">12m ago</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Sony WH-1000XM5</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">4 shops in T. Nagar &amp; Adyar</p>
+              <div class="flex items-baseline justify-between pt-0.5">
+                <span class="font-headline text-title-lg text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="title-lg">From ₹25,990</span>
+                <span class="font-label text-label-sm text-light-on-tertiary-container dark:text-dark-tertiary" data-design-text-token="label-sm">Compare →</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Product 2 -->
+          <a href="../product-comparison/ProductComparison.html" data-title="casio g-shock ga-2100 watch accessories" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-md shadow-[0_2px_10px_rgba(23,26,28,0.04)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.28)] hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change flex gap-gutter-md items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBkFhaN9Xr_H9118yWruQDyUy6SmkoYLRt0Kve3D3DMmm48lLyIYZNxyv1AGQo4sNCU7VIx3us1R6YpARuFXDiPJUcROE0kmjD0j8Wouc4nN44YTtZh_-vdDzY0Mf-HItWjiYnu4tLsOAfRfaNSxRvScdJERQgCVZKjWGOuEHYHwQtR8m7vvz2f9_MbBymswmijnY2ESDEQ2xdydPVCJ34QXhzITjZec-4FL337npzzeBvQq7GdMQ" alt="Casio G-Shock GA-2100" class="w-24 h-24 rounded-md object-cover bg-light-surface-container-low dark:bg-dark-surface-container shrink-0" data-stitch-original-src="23826f1dfe5130f2===../../images/product_watch.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Accessories</span>
+                <span data-component-id="badge-verified" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                  <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">28m ago</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Casio G-Shock GA-2100</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">3 shops in Pondy Bazaar</p>
+              <div class="flex items-baseline justify-between pt-0.5">
+                <span class="font-headline text-title-lg text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="title-lg">From ₹8,495</span>
+                <span class="font-label text-label-sm text-light-on-tertiary-container dark:text-dark-tertiary" data-design-text-token="label-sm">Compare →</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Product 3 -->
+          <a href="../product-comparison/ProductComparison.html" data-title="preethi zodiac mixer grinder home kitchen" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-md shadow-[0_2px_10px_rgba(23,26,28,0.04)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.28)] hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change flex gap-gutter-md items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7f38ZkxH62NxlYDvU7-f2uc0U5_vdCf13BhgG9VdRLzMBbImbgAVJ1_lOvsnVj8172f3Fblhnt1PiY-J97QL8M7PYCmtaG79n54u5NwlnUiTdENeP_FC46BEmU3RxoOmfqpECBAqpiKPcakZKrB73Bz3JpAC_-A6Cze70Em-nIPVjplo-3c0cbHQN9H212mqvsfVotgnunlG-2gnKXs9EZW36FN_gBLbb4vnQy4dCpXa_tmVkKw" alt="Preethi Zodiac Mixer Grinder" class="w-24 h-24 rounded-md object-cover bg-light-surface-container-low dark:bg-dark-surface-container shrink-0" data-stitch-original-src="8b1e37d7694c643d===../../images/product_mixer.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Home &amp; Kitchen</span>
+                <span data-component-id="badge-unverified" data-component-type="badge" data-component-variant="warning" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-warning-container dark:bg-dark-tertiary-container text-on-warning-container dark:text-dark-on-tertiary-container">
+                  <span class="material-symbols-outlined text-[12px]">schedule</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">2d ago</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Preethi Zodiac 750W</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">5 shops in T. Nagar &amp; Mylapore</p>
+              <div class="flex items-baseline justify-between pt-0.5">
+                <span class="font-headline text-title-lg text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="title-lg">From ₹7,850</span>
+                <span class="font-label text-label-sm text-light-on-tertiary-container dark:text-dark-tertiary" data-design-text-token="label-sm">Compare →</span>
+              </div>
+            </div>
+          </a>
+
+          <!-- Product 4 -->
+          <a href="../product-comparison/ProductComparison.html" data-title="lamy safari fountain pen notebook stationery" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="product-card bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant rounded-lg p-gutter-md shadow-[0_2px_10px_rgba(23,26,28,0.04)] dark:shadow-[0_4px_14px_rgba(0,0,0,0.28)] hover:border-light-primary dark:hover:border-dark-primary transition duration-state-change flex gap-gutter-md items-center">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD86o4lltHAfAv5InxKOujMkiyxHBcFqIJtfeM8bhyq0q8b8nNduJ46klioOX15WKRcTfJ97YhH-IQdo99LNXfVKEVl2pMhemtFeYlUnd8vPGyUGnjAbN9sdH3yDbuK_LX-z_ZuzeWYIFl-bHT-a-PqyVfgrV1n-JVF2hkaCPokx3B-I2y6fzVcmlaE9WPKDQwOLv2W3_1C8yvFiZzEZOQB4vtslHv1hUP_9lr_d3FqW0gQPiAHESUIen0b" alt="Hardcover A5 Notebook and Fountain Pen" class="w-24 h-24 rounded-md object-cover bg-light-surface-container-low dark:bg-dark-surface-container shrink-0" data-stitch-original-src="9e468b1eacfa4caf===../../images/product_stationery.jpg">
+            <div class="flex-1 min-w-0 flex flex-col gap-1">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="label-sm">Stationery</span>
+                <span data-component-id="badge-verified" data-component-type="badge" data-component-variant="success" class="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+                  <span class="material-symbols-outlined text-[12px]" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">45m ago</span>
+                </span>
+              </div>
+              <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Lamy Safari &amp; A5 Journal</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">2 shops in Nungambakkam</p>
+              <div class="flex items-baseline justify-between pt-0.5">
+                <span class="font-headline text-title-lg text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="title-lg">From ₹2,450</span>
+                <span class="font-label text-label-sm text-light-on-tertiary-container dark:text-dark-tertiary" data-design-text-token="label-sm">Compare →</span>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </section>
+
+      <!-- Can't find it? Customer Request CTA -->
+      <section class="rounded-lg bg-light-surface-container-low dark:bg-dark-surface-container-lowest border border-light-outline-variant dark:border-dark-outline-variant p-gutter-lg flex items-center justify-between gap-gutter-md">
+        <div>
+          <h3 class="font-headline text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Looking for a specific item?</h3>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Ask nearby Chennai shops if they have it in stock.</p>
+        </div>
+        <a href="../customer-request/CustomerProductRequest.html" class="shrink-0 px-gutter-md py-gutter-sm rounded-md bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-md">
+          <span data-design-text-token="label-md">Request</span>
+        </a>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation -->
+    <nav aria-label="Primary navigation" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-light-surface-container-lowest/95 dark:bg-dark-surface-container-lowest/95 backdrop-blur-md border-t border-light-outline-variant dark:border-dark-outline-variant px-gutter-lg py-2 flex items-center justify-around">
+      <a href="CustomerHome.html" class="flex flex-col items-center gap-0.5 text-light-primary dark:text-dark-primary">
+        <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;">home</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Discover</span>
+      </a>
+      <a href="../nearby-map/NearbyMap.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[22px]">explore</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Map</span>
+      </a>
+      <a href="../product-comparison/ProductComparison.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[22px]">compare_arrows</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Compare</span>
+      </a>
+      <a href="../customer-profile/CustomerFavouritesProfile.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-on-surface dark:hover:text-dark-on-surface">
+        <span class="material-symbols-outlined text-[22px]">person</span>
+        <span class="font-label text-label-sm" data-design-text-token="label-sm">Profile</span>
+      </a>
+    </nav>
+
+    <!-- Location Picker Modal -->
+    <div id="location-modal" hidden class="fixed inset-0 z-40 bg-black/50 flex items-end justify-center">
+      <div class="w-full max-w-[390px] bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest border-t border-light-outline-variant dark:border-dark-outline-variant rounded-t-xl p-gutter-xl flex flex-col gap-gutter-md shadow-xl">
+        <div class="flex items-center justify-between">
+          <h3 class="font-headline text-headline-sm text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-sm">Choose Chennai neighbourhood</h3>
+          <button type="button" onclick="toggleLocationModal()" aria-label="Close" class="w-8 h-8 rounded-full bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface flex items-center justify-center">
+            <span class="material-symbols-outlined text-[18px]">close</span>
+          </button>
+        </div>
+        <div class="flex flex-col gap-gutter-sm">
+          <button type="button" onclick="setLocation(&#39;T. Nagar, Chennai&#39;)" class="w-full text-left px-gutter-lg py-gutter-md rounded-md border border-light-primary dark:border-dark-primary bg-light-primary-container/50 dark:bg-dark-primary-container/50 font-label text-label-lg text-light-on-surface dark:text-dark-on-surface">T. Nagar, Chennai (600017)</button>
+          <button type="button" onclick="setLocation(&#39;Adyar, Chennai&#39;)" class="w-full text-left px-gutter-lg py-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">Adyar, Chennai (600020)</button>
+          <button type="button" onclick="setLocation(&#39;Anna Nagar, Chennai&#39;)" class="w-full text-left px-gutter-lg py-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">Anna Nagar, Chennai (600040)</button>
+          <button type="button" onclick="setLocation(&#39;Mylapore, Chennai&#39;)" class="w-full text-left px-gutter-lg py-gutter-md rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-lowest font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">Mylapore, Chennai (600004)</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    function syncThemeButton() {
+      const isDark = document.documentElement.classList.contains('dark');
+      const icon = document.getElementById('theme-icon');
+      if (icon) icon.textContent = isDark ? 'light_mode' : 'dark_mode';
+    }
+    function toggleNearbyTheme() {
+      const isDark = document.documentElement.classList.toggle('dark');
+      try { localStorage.setItem('nearby-theme', isDark ? 'dark' : 'light'); } catch (e) {}
+      syncThemeButton();
+    }
+    syncThemeButton();
+
+    function toggleLocationModal() {
+      const m = document.getElementById('location-modal');
+      m.hidden = !m.hidden;
+    }
+    function setLocation(loc) {
+      document.getElementById('active-location').textContent = loc;
+      toggleLocationModal();
+    }
+    function filterProducts(q) {
+      const query = q.trim().toLowerCase();
+      const cards = document.querySelectorAll('.product-card');
+      let visible = 0;
+      cards.forEach(c => {
+        const match = !query || c.dataset.title.includes(query);
+        c.hidden = !match;
+        if (match) visible++;
+      });
+      document.getElementById('result-count').textContent = visible + (visible === 1 ? ' item' : ' items');
+    }
+    function selectCategory(cat) {
+      const input = document.getElementById('universal-search');
+      input.value = cat;
+      filterProducts(cat);
+    }
+  </script>
+
+
+</body></html>

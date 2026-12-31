@@ -9,13 +9,15 @@ import type {
   VendorProfile,
 } from '../types';
 
+const assetUrl = (filename: string) => `${import.meta.env.BASE_URL}src/assets/images/${filename}`;
+
 export const IMAGES = {
-  storeElectronics: '/src/assets/images/store_electronics_1798384189836.jpg',
-  headphones: '/src/assets/images/product_headphones_1798384188953.jpg',
-  watch: '/src/assets/images/product_watch_1798384190486.jpg',
-  mixer: '/src/assets/images/product_mixer_1798384190796.jpg',
-  stationery: '/src/assets/images/product_stationery_1798384189688.jpg',
-  speaker: '/src/assets/images/product_speaker_1798384189655.jpg',
+  storeElectronics: assetUrl('store_electronics_1798384189836.jpg'),
+  headphones: assetUrl('product_headphones_1798384188953.jpg'),
+  watch: assetUrl('product_watch_1798384190486.jpg'),
+  mixer: assetUrl('product_mixer_1798384190796.jpg'),
+  stationery: assetUrl('product_stationery_1798384189688.jpg'),
+  speaker: assetUrl('product_speaker_1798384189655.jpg'),
 } as const;
 
 export const NEIGHBOURHOODS: Neighbourhood[] = [
